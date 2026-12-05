@@ -1,0 +1,19 @@
+
+# Environment variables and API keys
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Uploaded PDF files
+uploaded_document.pdf
+
+# System files
+.DS_Store
